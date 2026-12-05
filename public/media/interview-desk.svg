@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" rx="24" fill="#e7eef4"/>
+  <rect x="70" y="70" width="220" height="220" rx="18" fill="#fffcf7" stroke="#1f4b6e" stroke-width="4"/>
+  <rect x="96" y="110" width="168" height="16" rx="8" fill="#1f4b6e"/>
+  <rect x="96" y="146" width="120" height="16" rx="8" fill="#c46b2d"/>
+  <rect x="96" y="182" width="148" height="16" rx="8" fill="#1f4b6e"/>
+  <rect x="340" y="90" width="230" height="180" rx="18" fill="#1f4b6e"/>
+  <text x="364" y="170" fill="#f4fbff" font-family="Georgia, serif" font-size="28">Proposed</text>
+  <text x="364" y="210" fill="#e3a06a" font-family="Georgia, serif" font-size="22">then confirmed</text>
+</svg>
